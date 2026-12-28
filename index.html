@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyen Ngoc Huy | Software Developer</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 950px; margin: auto; padding: 35px 22px; }
+    nav {
+      display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 15px;
+      border-bottom: 1px solid #273449; padding-bottom: 20px;
+    }
+    nav strong { color: white; font-size: 19px; }
+    nav a { margin-left: 18px; color: #cbd5e1; }
+    .hero { padding: 85px 0 65px; }
+    .tag { color: #60a5fa; font-weight: bold; }
+    h1 { font-size: clamp(36px, 7vw, 58px); line-height: 1.15; margin: 15px 0; }
+    h2 { color: white; margin-top: 55px; }
+    .muted { color: #94a3b8; }
+    .buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+    .btn {
+      padding: 10px 18px; border-radius: 7px;
+      border: 1px solid #475569; color: white;
+    }
+    .primary { background: #2563eb; border-color: #2563eb; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 18px; }
+    .card {
+      background: #111c30; border: 1px solid #26364d;
+      border-radius: 12px; padding: 22px;
+    }
+    .card h3 { color: white; margin-top: 0; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills span {
+      background: #17263e; padding: 7px 13px;
+      border-radius: 6px; color: #bfdbfe;
+    }
+    footer { border-top: 1px solid #273449; margin-top: 65px; padding-top: 25px; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <nav>
+    <strong>Nguyen Ngoc Huy</strong>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="about">
+    <div class="tag">SOFTWARE DEVELOPER</div>
+    <h1>Hi, I'm Nguyen<br>Ngoc Huy.</h1>
+    <h3>.NET Backend Developer | Full-stack Developer</h3>
+    <p class="muted">
+      Software Engineering graduate from FPT University.
+      Interested in backend development, building RESTful APIs,
+      and developing full-stack web applications.
+    </p>
+    <div class="buttons">
+      <a class="btn primary" href="#projects">View Projects</a>
+      <a class="btn" href="mailto:nguyenngochuy10062004@gmail.com">Contact Me</a>
+      <a class="btn" href="https://github.com/Ng-NgHuy">GitHub</a>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <span>C#</span><span>Java</span><span>JavaScript</span>
+      <span>ASP.NET Core</span><span>Spring Boot</span>
+      <span>ReactJS</span><span>Entity Framework Core</span>
+      <span>PostgreSQL</span><span>SQL Server</span>
+      <span>MySQL</span><span>Docker</span>
+      <span>Git</span><span>Postman</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>ReTrade</h3>
+        <p class="muted">Second-Hand Trading Platform</p>
+        <p>
+          Full-stack trading platform developed with
+          ASP.NET Core, ReactJS and PostgreSQL.
+          Includes JWT authentication and real-time
+          communication using SignalR.
+        </p>
+        <p><strong>Tech:</strong> C#, ASP.NET Core, ReactJS, PostgreSQL, Docker</p>
+        <a href="https://re-trade-frontend.vercel.app">Live Demo →</a>
+      </div>
+
+      <div class="card">
+        <h3>Music Online</h3>
+        <p class="muted">Online Music Streaming Website</p>
+        <p>
+          Web-based music streaming application
+          developed using Java and Spring Boot.
+        </p>
+        <p><strong>Tech:</strong> Java, Spring Boot, JavaScript, MySQL</p>
+        <a href="https://github.com/huynnce180178/Music-Online-API">Backend →</a>
+        <br>
+        <a href="https://github.com/huynnce180178/Music-Online-Client">Frontend →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:nguyenngochuy10062004@gmail.com">
+      nguyenngochuy10062004@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/Ng-NgHuy">
+      github.com/Ng-NgHuy</a></p>
+    <p>Location: Vinh Long, Vietnam</p>
+  </section>
+
+  <footer class="muted">
+    © 2026 Nguyen Ngoc Huy. All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
